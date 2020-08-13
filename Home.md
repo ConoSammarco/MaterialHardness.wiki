@@ -1,0 +1,7 @@
+Welcome to the MaterialHardness wiki!
+
+
+This repository has been created by Cono Sammarco, an undergraduate electrical engineering researcher in Professor Chee-Keong Tan's Lab at Clarkson University.
+
+
+The purpose of these python scripts is, to first calculate the ionicity and the contribution to the energy bandgap per each bond of a specific theoretical material. After all the bond information is collected and analyzed through the Calculating_C.py script, The HardnessCalc.py script can be utilized to calculate the theoretical hardness of the material. This physical information is useful for fabrication purposes and to determine the Ionocity and Energy bandgap of the material.  
